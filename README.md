@@ -113,13 +113,6 @@ npm run preview
    - 📄 Export JSON - Save grid, config, and results
    - 🖼️ Export PNG - Capture grid visualization
 
-## 🎯 Performance Targets
-
-Based on the product spec:
-
-- **Time-to-first-path**: < 200ms for 100×60 grid (Rust/WASM, warm)
-- **Rust/WASM speedup**: 2x or better vs JavaScript on large grids (10k-50k nodes)
-- **Animation**: 30 fps base, adjustable 0.25x to 4x
 
 ## 📊 Metrics Explained
 
@@ -161,30 +154,6 @@ Based on the product spec:
 - 🟢 **Green** - Start position
 - 🔴 **Red** - Goal position
 
-## 🔧 Project Structure
-
-```
-rust_pathfinder/
-├── src/
-│   └── lib.rs              # Rust algorithm implementation
-├── www/
-│   ├── main.tsx            # React entry point
-│   ├── App.tsx             # Main app component
-│   ├── store.ts            # Zustand state management
-│   ├── types.ts            # TypeScript type definitions
-│   ├── presets.ts          # Grid preset generators
-│   ├── wasm-loader.ts      # WASM initialization
-│   ├── algorithms/
-│   │   └── javascript.ts   # JavaScript A* implementation
-│   └── components/
-│       ├── GridCanvas.tsx  # Grid rendering & interaction
-│       ├── Controls.tsx    # Algorithm controls
-│       ├── BenchmarkPanel.tsx  # Performance metrics
-│       └── Toolbar.tsx     # Drawing tools & export
-├── Cargo.toml              # Rust dependencies
-├── package.json            # Node dependencies
-└── vite.config.ts          # Vite configuration
-```
 
 ## 🐛 Troubleshooting
 
@@ -205,22 +174,6 @@ rust_pathfinder/
 - Check for browser extensions blocking canvas
 - Try different zoom levels
 
-## 🚧 Future Enhancements
-
-- **WebGPU Rendering**: Heatmap visualization for large grids
-- **Bidirectional A***: Search from both start and goal
-- **Jump Point Search**: Optimized for uniform grids
-- **Step-through Debugger**: Inspect open/closed sets
-- **Shareable URLs**: Encode grid state in URL
-- **Keyboard Controls**: Accessibility improvements
-
-## 📄 License
-
-This project is open source and available under the MIT License.
-
-## 🤝 Contributing
-
-Contributions are welcome! Please feel free to submit issues or pull requests.
 
 ## 📚 References
 
